@@ -1,3 +1,5 @@
+
+
 # java个人学习项目
 
 本项目记录一些个人学习java的总结和项目实践,作为自己的技术积累。
@@ -34,7 +36,7 @@ study4j/(父工程)
 ## 文档和代码
 - Java 基础总结
     - [Java 基础类型总结](./study4j-base/src/main/java/com/yincongyang/base/structure/基本数据类型.md)：[相关代码](./study4j-base/src/main/java/com/yincongyang/base/structure/basetype)
-    - [Java 集合总结](./study4j-base/src/main/java/com/yincongyang/base/structure/Java集合总结.md)：[相关代码](./study4j-base/src/main/java/com/yincongyang/base/structure/container)
+    - [Java 集合总结](./study4j-jdk/study4j-jdk-collection/src/main/java/com/ycy/study4j/jdk/collection/Java集合总结.md)：[相关代码](./study4j-jdk/study4j-jdk-collection/src/main/java/com/ycy/study4j/jdk/collection/container)
     - [Java IO总结](./study4j-base/src/main/java/com/yincongyang/base/io/readme.md)：[相关代码](./study4j-base/src/main/java/com/yincongyang/base/io)
     - [Java 反射总结](./study4j-base/src/main/java/com/yincongyang/base/reflection/Java反射详解.md):[相关代码](./study4j-base/src/main/java/com/yincongyang/base/reflection)
     - [Java 注解原理](./study4j-base/src/main/java/com/yincongyang/base/annotation/Java注解使用详解.md):[相关代码](./study4j-base/src/main/java/com/yincongyang/base/annotation)
